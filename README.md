@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Anushaanil/DSA_Practice/tree/master/LeetCode%20Submissions/Arrays_Strings/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Anushaanil/DSA_Practice/tree/master/LeetCode%20Submissions/Arrays_Strings/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Anushaanil/DSA_Practice/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Anushaanil/DSA_Practice/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Anushaanil/DSA_Practice/tree/master/LeetCode%20Submissions/Arrays_Strings/0055-jump-game) |
 | [0066-plus-one](https://github.com/Anushaanil/DSA_Practice/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/Anushaanil/DSA_Practice/tree/master/LeetCode%20Submissions/Arrays_Strings/0068-text-justification) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Anushaanil/DSA_Practice/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Anushaanil/DSA_Practice/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Anushaanil/DSA_Practice/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Anushaanil/DSA_Practice/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Anushaanil/DSA_Practice/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/Anushaanil/DSA_Practice/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/Anushaanil/DSA_Practice/tree/master/0212-word-search-ii) |
@@ -405,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Anushaanil/DSA_Practice/tree/master/0148-sort-list) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Anushaanil/DSA_Practice/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
