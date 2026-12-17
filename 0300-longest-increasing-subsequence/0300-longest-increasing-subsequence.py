@@ -1,11 +1,25 @@
 class Solution:
     def lengthOfLIS(self, nums: list[int]) -> int:
-        # Bottom up
-        length_list = [1] * len(nums)
+        valid_subsequence = []
 
-        for i in range(len(nums)):
-            for j in range(0, i):
-                if nums[j] < nums[i]:
-                    length_list[i] = max(length_list[i], 1 + length_list[j])
-        
-        return max(length_list)
+        for num in nums:
+            if not valid_subsequence or num > valid_subsequence[-1]:
+                valid_subsequence.append(num)
+            
+            else:
+                # finds 1st no. greater than num in array, built in binary search fn
+                # idx = bisect_left(valid_subsequence, num)
+                left = 0
+                right = len(valid_subsequence) - 1
+
+                while left <= right:
+                    mid = (left + right)//2
+                    
+                    if valid_subsequence[mid] < num:
+                        left = mid + 1
+                    else:
+                        right = mid - 1
+                
+                valid_subsequence[left] = num
+
+        return len(valid_subsequence)
