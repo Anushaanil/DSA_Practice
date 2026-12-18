@@ -2,28 +2,19 @@ class Solution:
     def minPathSum(self, grid: list[list[int]]) -> int:
         row_size = len(grid)
         col_size = len(grid[0])
-        dp = {}
 
-        def solve(row, col):
-            if row == row_size - 1 and col == col_size -1:
-                dp[(row, col)] = grid[row][col]
-                return dp[(row, col)]
-            
-            if (row, col) in dp:
-                return dp[(row, col)]
-            
-            # last row can only go right
-            if row == row_size - 1:
-                dp[(row, col)] = grid[row][col] + solve(row, col+1)
-                return dp[(row, col)]
-            
-            # can only go down
-            elif col == col_size -1:
-                dp[(row, col)] = grid[row][col] + solve(row+1, col)
-                return dp[(row, col)]
-            
-            else:
-                dp[(row, col)] = grid[row][col] + min(solve(row+1, col), solve(row, col+1))
-                return dp[(row, col)]
+        for row in range(row_size):
+            for col in range(col_size):
+                if row == 0 and col == 0:
+                    continue
+
+                elif row == 0:
+                    grid[row][col]+= grid[row][col-1]
+                
+                elif col == 0:
+                    grid[row][col]+=grid[row-1][col]
+
+                else:
+                    grid[row][col] += min(grid[row-1][col], grid[row][col-1])
         
-        return solve(0, 0)
+        return grid[row_size-1][col_size-1]
