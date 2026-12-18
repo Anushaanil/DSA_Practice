@@ -1,9 +1,11 @@
 class Solution:
     def minimumTotal(self, triangle: list[list[int]]) -> int:
-        dp = triangle[len(triangle) - 1]
+        row_size = len(triangle)
 
-        for row in range(len(triangle)-2, -1, -1):
+        for row in range(1, row_size):
             for col in range(len(triangle[row])):
-                dp[col] = triangle[row][col] + min(dp[col], dp[col+1])
-        
-        return dp[0]
+                triangle[row][col] += min(
+                                        (triangle[row-1][max(col-1, 0)]), 
+                                        (triangle[row-1][min(col, len(triangle[row-1])-1)])
+                                    )
+        return min(triangle[row_size-1])
