@@ -1,33 +1,12 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        dp = {}
+        buy1 = buy2 = float('-inf')
+        sell1 = sell2 = 0
+        
+        for price in prices:
+            buy1 = max(buy1, -price)
+            sell1 = max(sell1, buy1 + price)
+            buy2 = max(buy2, sell1 - price)
+            sell2 = max(sell2, buy2 + price)
 
-        def solve(ind, buy, cap):
-            if cap == 0:
-                return 0
-
-            if ind == len(prices): 
-                return 0
-
-            if (ind, buy, cap) in dp:
-                return dp[(ind, buy, cap)] 
-            
-            profit = 0
-
-            if buy:
-                profit = max(
-                    -prices[ind] + solve(ind+1, 0, cap), # subtract val from profit as we buy
-                    0 + solve(ind+1, 1, cap) # no val as we did not choose to buy
-                )
-
-            # sell
-            else:
-                profit  = max(
-                    prices[ind] + solve(ind+1, 1, cap-1), # as well sell, add on to profit
-                    0 + solve(ind+1, 0, cap) # no sell
-                )
-
-            dp[(ind, buy, cap)] = profit
-            return dp[(ind, buy, cap)]
-
-        return solve(0, 1, 2)
+        return sell2
