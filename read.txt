@@ -1,0 +1,19 @@
+If you're an engineer, I'm begging you to study:
+
+1. Netflix's chaos engineering — not the philosophy, the experiment design. Blast radius, abort conditions, what you measure after.
+2. Google's SRE book — SLIs, error budgets, load balancing. Skip the org charts.
+3. Stripe's API design — idempotency, versioning, backwards compatibility. The part that saves your 2 a.m. page.
+4. Cloudflare's postmortems — what broke, the mitigation, and whether the fix held.
+5. Discord's database migrations — how to change a schema on a live database without taking writes down.
+6. Figma's Postgres scaling — where read replicas, sharding, and caching start paying for themselves.
+7. Shopify's modular monolith — why they didn't go microservices, and where the boundary sits.
+8. WhatsApp at huge scale — what a tiny team chose not to build.
+9. Zerodha's boring tech stack — why "boring" wins when the bill is real.
+10. 37signals leaving the cloud — the cost and control math behind going back.
+11. Jeff Dean's latency numbers — how each order of magnitude of traffic changes what you optimize.
+
+Now the part most people skip: how to read them.
+
+One per week. After each, write four lines — the constraint, the decision, the trade-off they accepted, what you'd do differently. If you can't explain the trade-off to another engineer, you didn't read it. You skimmed it.
+
+Pick one. This week.
